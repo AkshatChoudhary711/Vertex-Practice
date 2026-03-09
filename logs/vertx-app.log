@@ -1,0 +1,310 @@
+2026-03-05 15:12:20,733 [main] DEBUG io.vertx.core.logging.LoggerFactory - Using io.vertx.core.logging.SLF4JLogDelegateFactory
+2026-03-05 15:12:20,826 [main] DEBUG i.n.u.i.l.InternalLoggerFactory - Using SLF4J as the default logging framework
+2026-03-05 15:12:20,827 [main] DEBUG i.n.util.internal.PlatformDependent - Platform: Windows
+2026-03-05 15:12:20,829 [main] DEBUG i.n.util.internal.PlatformDependent0 - -Dio.netty.noUnsafe: false
+2026-03-05 15:12:20,830 [main] DEBUG i.n.util.internal.PlatformDependent0 - Java version: 21
+2026-03-05 15:12:20,831 [main] DEBUG i.n.util.internal.PlatformDependent0 - sun.misc.Unsafe.theUnsafe: available
+2026-03-05 15:12:20,832 [main] DEBUG i.n.util.internal.PlatformDependent0 - sun.misc.Unsafe.copyMemory: available
+2026-03-05 15:12:20,833 [main] DEBUG i.n.util.internal.PlatformDependent0 - java.nio.Buffer.address: available
+2026-03-05 15:12:20,834 [main] DEBUG i.n.util.internal.PlatformDependent0 - direct buffer constructor: unavailable
+java.lang.NoSuchMethodException: java.nio.DirectByteBuffer.<init>(long,int)
+	at java.base/java.lang.Class.getConstructor0(Class.java:3763)
+	at java.base/java.lang.Class.getDeclaredConstructor(Class.java:2932)
+	at io.netty.util.internal.PlatformDependent0$4.run(PlatformDependent0.java:232)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:319)
+	at io.netty.util.internal.PlatformDependent0.<clinit>(PlatformDependent0.java:227)
+	at io.netty.util.internal.PlatformDependent.isAndroid(PlatformDependent.java:289)
+	at io.netty.util.internal.PlatformDependent.<clinit>(PlatformDependent.java:92)
+	at io.vertx.core.impl.Utils.<clinit>(Utils.java:30)
+	at io.vertx.core.file.impl.FileCache.setupCacheDir(FileCache.java:50)
+	at io.vertx.core.file.impl.FileCache.setupCache(FileCache.java:29)
+	at io.vertx.core.file.impl.FileResolver.<init>(FileResolver.java:65)
+	at io.vertx.core.impl.VertxFactory.createFileResolver(VertxFactory.java:164)
+	at io.vertx.core.impl.VertxFactory.vertx(VertxFactory.java:78)
+	at io.vertx.core.Vertx.vertx(Vertx.java:86)
+	at io.vertx.core.Vertx.vertx(Vertx.java:76)
+	at io.vertx.starter.MainVerticle.main(MainVerticle.java:14)
+2026-03-05 15:12:20,836 [main] DEBUG i.n.util.internal.PlatformDependent0 - java.nio.Bits.unaligned: available, true
+2026-03-05 15:12:20,837 [main] DEBUG i.n.util.internal.PlatformDependent0 - jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable
+java.lang.IllegalAccessException: class io.netty.util.internal.PlatformDependent0$6 cannot access class jdk.internal.misc.Unsafe (in module java.base) because module java.base does not export jdk.internal.misc to unnamed module @6ee52dcd
+	at java.base/jdk.internal.reflect.Reflection.newIllegalAccessException(Reflection.java:394)
+	at java.base/java.lang.reflect.AccessibleObject.checkAccess(AccessibleObject.java:714)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:571)
+	at io.netty.util.internal.PlatformDependent0$6.run(PlatformDependent0.java:347)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:319)
+	at io.netty.util.internal.PlatformDependent0.<clinit>(PlatformDependent0.java:338)
+	at io.netty.util.internal.PlatformDependent.isAndroid(PlatformDependent.java:289)
+	at io.netty.util.internal.PlatformDependent.<clinit>(PlatformDependent.java:92)
+	at io.vertx.core.impl.Utils.<clinit>(Utils.java:30)
+	at io.vertx.core.file.impl.FileCache.setupCacheDir(FileCache.java:50)
+	at io.vertx.core.file.impl.FileCache.setupCache(FileCache.java:29)
+	at io.vertx.core.file.impl.FileResolver.<init>(FileResolver.java:65)
+	at io.vertx.core.impl.VertxFactory.createFileResolver(VertxFactory.java:164)
+	at io.vertx.core.impl.VertxFactory.vertx(VertxFactory.java:78)
+	at io.vertx.core.Vertx.vertx(Vertx.java:86)
+	at io.vertx.core.Vertx.vertx(Vertx.java:76)
+	at io.vertx.starter.MainVerticle.main(MainVerticle.java:14)
+2026-03-05 15:12:20,837 [main] DEBUG i.n.util.internal.PlatformDependent0 - java.nio.DirectByteBuffer.<init>(long, int): unavailable
+2026-03-05 15:12:20,837 [main] DEBUG i.n.util.internal.PlatformDependent - sun.misc.Unsafe: available
+2026-03-05 15:12:20,851 [main] DEBUG i.n.util.internal.PlatformDependent - maxDirectMemory: 4213178368 bytes (maybe)
+2026-03-05 15:12:20,851 [main] DEBUG i.n.util.internal.PlatformDependent - -Dio.netty.tmpdir: C:\Users\2441166\AppData\Local\Temp (java.io.tmpdir)
+2026-03-05 15:12:20,851 [main] DEBUG i.n.util.internal.PlatformDependent - -Dio.netty.bitMode: 64 (sun.arch.data.model)
+2026-03-05 15:12:20,852 [main] DEBUG i.n.util.internal.PlatformDependent - -Dio.netty.maxDirectMemory: -1 bytes
+2026-03-05 15:12:20,853 [main] DEBUG i.n.util.internal.PlatformDependent - -Dio.netty.uninitializedArrayAllocationThreshold: -1
+2026-03-05 15:12:20,855 [main] DEBUG io.netty.util.internal.CleanerJava9 - java.nio.ByteBuffer.cleaner(): available
+2026-03-05 15:12:20,855 [main] DEBUG i.n.util.internal.PlatformDependent - -Dio.netty.noPreferDirect: false
+2026-03-05 15:12:20,869 [main] DEBUG i.n.c.MultithreadEventLoopGroup - -Dio.netty.eventLoopThreads: 24
+2026-03-05 15:12:20,895 [main] DEBUG i.n.u.i.InternalThreadLocalMap - -Dio.netty.threadLocalMap.stringBuilder.initialSize: 1024
+2026-03-05 15:12:20,895 [main] DEBUG i.n.u.i.InternalThreadLocalMap - -Dio.netty.threadLocalMap.stringBuilder.maxSize: 4096
+2026-03-05 15:12:20,900 [main] DEBUG io.netty.channel.nio.NioEventLoop - -Dio.netty.noKeySetOptimization: false
+2026-03-05 15:12:20,900 [main] DEBUG io.netty.channel.nio.NioEventLoop - -Dio.netty.selectorAutoRebuildThreshold: 512
+2026-03-05 15:12:20,907 [main] DEBUG i.n.util.internal.PlatformDependent - org.jctools-core.MpscChunkedArrayQueue: available
+2026-03-05 15:12:21,062 [main] DEBUG i.n.r.d.DefaultDnsServerAddressStreamProvider - Default DNS servers: [/10.226.33.200:53, /10.238.52.100:53] (sun.net.dns.ResolverConfiguration)
+2026-03-05 15:12:21,112 [vert.x-eventloop-thread-0] DEBUG io.netty.util.NetUtil - -Djava.net.preferIPv4Stack: false
+2026-03-05 15:12:21,112 [vert.x-eventloop-thread-0] DEBUG io.netty.util.NetUtil - -Djava.net.preferIPv6Addresses: false
+2026-03-05 15:12:21,115 [vert.x-eventloop-thread-0] DEBUG io.netty.util.NetUtil - Loopback interface: loopback_0 (Software Loopback Interface 1, 0:0:0:0:0:0:0:1)
+2026-03-05 15:12:21,116 [vert.x-eventloop-thread-0] DEBUG io.netty.util.NetUtil - Failed to get SOMAXCONN from sysctl and file \proc\sys\net\core\somaxconn. Default: 200
+2026-03-05 15:12:21,133 [vert.x-eventloop-thread-0] DEBUG io.netty.util.ResourceLeakDetector - -Dio.netty.leakDetection.level: simple
+2026-03-05 15:12:21,133 [vert.x-eventloop-thread-0] DEBUG io.netty.util.ResourceLeakDetector - -Dio.netty.leakDetection.targetRecords: 4
+2026-03-05 15:12:21,136 [vert.x-eventloop-thread-0] DEBUG i.n.buffer.PooledByteBufAllocator - -Dio.netty.allocator.numHeapArenas: 24
+2026-03-05 15:12:21,137 [vert.x-eventloop-thread-0] DEBUG i.n.buffer.PooledByteBufAllocator - -Dio.netty.allocator.numDirectArenas: 24
+2026-03-05 15:12:21,137 [vert.x-eventloop-thread-0] DEBUG i.n.buffer.PooledByteBufAllocator - -Dio.netty.allocator.pageSize: 8192
+2026-03-05 15:12:21,137 [vert.x-eventloop-thread-0] DEBUG i.n.buffer.PooledByteBufAllocator - -Dio.netty.allocator.maxOrder: 11
+2026-03-05 15:12:21,137 [vert.x-eventloop-thread-0] DEBUG i.n.buffer.PooledByteBufAllocator - -Dio.netty.allocator.chunkSize: 16777216
+2026-03-05 15:12:21,137 [vert.x-eventloop-thread-0] DEBUG i.n.buffer.PooledByteBufAllocator - -Dio.netty.allocator.tinyCacheSize: 512
+2026-03-05 15:12:21,137 [vert.x-eventloop-thread-0] DEBUG i.n.buffer.PooledByteBufAllocator - -Dio.netty.allocator.smallCacheSize: 256
+2026-03-05 15:12:21,137 [vert.x-eventloop-thread-0] DEBUG i.n.buffer.PooledByteBufAllocator - -Dio.netty.allocator.normalCacheSize: 64
+2026-03-05 15:12:21,137 [vert.x-eventloop-thread-0] DEBUG i.n.buffer.PooledByteBufAllocator - -Dio.netty.allocator.maxCachedBufferCapacity: 32768
+2026-03-05 15:12:21,137 [vert.x-eventloop-thread-0] DEBUG i.n.buffer.PooledByteBufAllocator - -Dio.netty.allocator.cacheTrimInterval: 8192
+2026-03-05 15:12:21,137 [vert.x-eventloop-thread-0] DEBUG i.n.buffer.PooledByteBufAllocator - -Dio.netty.allocator.cacheTrimIntervalMillis: 0
+2026-03-05 15:12:21,138 [vert.x-eventloop-thread-0] DEBUG i.n.buffer.PooledByteBufAllocator - -Dio.netty.allocator.useCacheForAllThreads: true
+2026-03-05 15:12:21,138 [vert.x-eventloop-thread-0] DEBUG i.n.buffer.PooledByteBufAllocator - -Dio.netty.allocator.maxCachedByteBuffersPerChunk: 1023
+2026-03-05 15:12:21,178 [vert.x-eventloop-thread-0] DEBUG io.netty.channel.DefaultChannelId - -Dio.netty.processId: 29936 (auto-detected)
+2026-03-05 15:12:21,185 [vert.x-eventloop-thread-0] DEBUG io.netty.channel.DefaultChannelId - -Dio.netty.machineId: dc:56:7b:ff:fe:88:6e:dc (auto-detected)
+2026-03-05 15:12:21,201 [vert.x-eventloop-thread-0] DEBUG io.netty.buffer.ByteBufUtil - -Dio.netty.allocator.type: pooled
+2026-03-05 15:12:21,202 [vert.x-eventloop-thread-0] DEBUG io.netty.buffer.ByteBufUtil - -Dio.netty.threadLocalDirectBufferSize: 0
+2026-03-05 15:12:21,202 [vert.x-eventloop-thread-0] DEBUG io.netty.buffer.ByteBufUtil - -Dio.netty.maxThreadLocalCharBufferSize: 16384
+2026-03-05 15:13:06,418 [vert.x-eventloop-thread-0] INFO  i.v.starter.verticles.MainVerticle - Start: io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:15:49,461 [vert.x-eventloop-thread-0] INFO  i.v.starter.verticles.MainVerticle - Start: io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:16:13,450 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Start: io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:19:17,612 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Start io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:19:17,710 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Start io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"7169df69-2d2a-4421-81b5-64e85b22cb46","name":"VerticleN"}
+2026-03-05 15:19:17,710 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Start io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"7169df69-2d2a-4421-81b5-64e85b22cb46","name":"VerticleN"}
+2026-03-05 15:19:17,710 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Start io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"7169df69-2d2a-4421-81b5-64e85b22cb46","name":"VerticleN"}
+2026-03-05 15:19:17,710 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Start io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"7169df69-2d2a-4421-81b5-64e85b22cb46","name":"VerticleN"}
+2026-03-05 15:25:39,157 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:25:39,163 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:25:39,164 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:25:39,166 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:25:39,170 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:25:39,186 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed 
+2026-03-05 15:25:39,192 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:25:39,198 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed 
+2026-03-05 15:25:39,230 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"e4cbfec7-3974-45a8-bbb9-d162c1bac199","name":"VerticleN"} 
+2026-03-05 15:25:39,230 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"e4cbfec7-3974-45a8-bbb9-d162c1bac199","name":"VerticleN"} 
+2026-03-05 15:25:39,230 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"e4cbfec7-3974-45a8-bbb9-d162c1bac199","name":"VerticleN"} 
+2026-03-05 15:25:39,230 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"e4cbfec7-3974-45a8-bbb9-d162c1bac199","name":"VerticleN"} 
+2026-03-05 15:26:33,077 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:26:33,082 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:26:33,085 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:26:33,088 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:26:33,096 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:26:33,114 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:26:33,120 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:26:33,130 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:26:33,162 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"3ab39ac9-d990-4ecc-9137-c3cb8900cee8","name":"VerticleN"} 
+2026-03-05 15:26:33,162 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"3ab39ac9-d990-4ecc-9137-c3cb8900cee8","name":"VerticleN"} 
+2026-03-05 15:26:33,162 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"3ab39ac9-d990-4ecc-9137-c3cb8900cee8","name":"VerticleN"} 
+2026-03-05 15:26:33,162 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"3ab39ac9-d990-4ecc-9137-c3cb8900cee8","name":"VerticleN"} 
+2026-03-05 15:27:41,182 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:27:41,186 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:27:41,187 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:27:41,190 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:27:41,192 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:27:41,209 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:27:41,216 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:27:41,224 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:27:41,253 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"67442988-2657-4d57-ad7d-90d73d087be8","name":"VerticleN"} 
+2026-03-05 15:27:41,253 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"67442988-2657-4d57-ad7d-90d73d087be8","name":"VerticleN"} 
+2026-03-05 15:27:41,253 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"67442988-2657-4d57-ad7d-90d73d087be8","name":"VerticleN"} 
+2026-03-05 15:27:41,253 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"67442988-2657-4d57-ad7d-90d73d087be8","name":"VerticleN"} 
+2026-03-05 15:28:20,898 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:28:20,905 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:28:20,908 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:28:20,910 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:28:20,911 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:28:20,928 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:28:20,934 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:28:20,938 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:28:20,984 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"3298a2f5-f1ae-4143-a49c-3fd7bfb1fd3f","name":"VerticleN"} 
+2026-03-05 15:28:20,984 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"3298a2f5-f1ae-4143-a49c-3fd7bfb1fd3f","name":"VerticleN"} 
+2026-03-05 15:28:20,984 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"3298a2f5-f1ae-4143-a49c-3fd7bfb1fd3f","name":"VerticleN"} 
+2026-03-05 15:28:20,984 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"3298a2f5-f1ae-4143-a49c-3fd7bfb1fd3f","name":"VerticleN"} 
+2026-03-05 15:29:34,534 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:29:34,602 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:29:34,664 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:29:34,671 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:29:34,725 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:29:34,791 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:29:34,796 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:29:34,799 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:29:34,852 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"cb80f1ed-c3fe-4f9a-b78e-02987d747db6","name":"VerticleN"} 
+2026-03-05 15:29:34,852 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"cb80f1ed-c3fe-4f9a-b78e-02987d747db6","name":"VerticleN"} 
+2026-03-05 15:29:34,852 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"cb80f1ed-c3fe-4f9a-b78e-02987d747db6","name":"VerticleN"} 
+2026-03-05 15:29:34,852 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"cb80f1ed-c3fe-4f9a-b78e-02987d747db6","name":"VerticleN"} 
+2026-03-05 15:30:18,177 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:30:18,182 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:30:18,184 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:30:18,185 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:30:18,189 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:30:18,205 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:30:18,210 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:30:18,213 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:30:18,262 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"ff3fbd1c-6500-4bac-85f5-577fc359dc18","name":"VerticleN"} 
+2026-03-05 15:30:18,262 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"ff3fbd1c-6500-4bac-85f5-577fc359dc18","name":"VerticleN"} 
+2026-03-05 15:30:18,262 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"ff3fbd1c-6500-4bac-85f5-577fc359dc18","name":"VerticleN"} 
+2026-03-05 15:30:18,262 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"ff3fbd1c-6500-4bac-85f5-577fc359dc18","name":"VerticleN"} 
+2026-03-05 15:30:55,703 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:30:55,709 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:30:55,712 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:30:55,714 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:30:55,718 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:30:55,737 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:30:55,745 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:30:55,758 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:30:55,803 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"a55ea353-03a9-40b8-bf6c-e8ee7dc87deb","name":"VerticleN"} 
+2026-03-05 15:30:55,803 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"a55ea353-03a9-40b8-bf6c-e8ee7dc87deb","name":"VerticleN"} 
+2026-03-05 15:30:55,803 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"a55ea353-03a9-40b8-bf6c-e8ee7dc87deb","name":"VerticleN"} 
+2026-03-05 15:30:55,803 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"a55ea353-03a9-40b8-bf6c-e8ee7dc87deb","name":"VerticleN"} 
+2026-03-05 15:32:01,960 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:32:01,966 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:32:01,968 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:32:01,969 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:32:01,972 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:32:01,991 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:32:01,997 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:32:02,002 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:32:02,033 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"24ec75b3-e8da-4146-bda4-74016ef42b93","name":"VerticleN"} 
+2026-03-05 15:32:02,033 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"24ec75b3-e8da-4146-bda4-74016ef42b93","name":"VerticleN"} 
+2026-03-05 15:32:02,033 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"24ec75b3-e8da-4146-bda4-74016ef42b93","name":"VerticleN"} 
+2026-03-05 15:32:02,033 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"24ec75b3-e8da-4146-bda4-74016ef42b93","name":"VerticleN"} 
+2026-03-05 15:32:17,966 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:32:17,971 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:32:17,973 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:32:17,977 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:32:17,981 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:32:18,004 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:32:18,015 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:32:18,025 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:32:18,067 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"9f69adf0-0bff-4641-ac8c-297273c3bc2e","name":"VerticleN"} 
+2026-03-05 15:32:18,067 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"9f69adf0-0bff-4641-ac8c-297273c3bc2e","name":"VerticleN"} 
+2026-03-05 15:32:18,067 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"9f69adf0-0bff-4641-ac8c-297273c3bc2e","name":"VerticleN"} 
+2026-03-05 15:32:18,067 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"9f69adf0-0bff-4641-ac8c-297273c3bc2e","name":"VerticleN"} 
+2026-03-05 15:32:31,485 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:32:31,496 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:32:31,500 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:32:31,502 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:32:31,511 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:32:31,541 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:32:31,556 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:32:31,567 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:32:31,616 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"53eba8a2-3cef-4759-a6d7-46293e764a63","name":"VerticleN"} 
+2026-03-05 15:32:31,616 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"53eba8a2-3cef-4759-a6d7-46293e764a63","name":"VerticleN"} 
+2026-03-05 15:32:31,616 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"53eba8a2-3cef-4759-a6d7-46293e764a63","name":"VerticleN"} 
+2026-03-05 15:32:31,616 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"53eba8a2-3cef-4759-a6d7-46293e764a63","name":"VerticleN"} 
+2026-03-05 15:33:39,446 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:33:39,450 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:33:39,452 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:33:39,453 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:33:39,458 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:33:39,478 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:33:39,483 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:33:39,491 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:33:39,531 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"f1eb6420-8d7b-4dea-94a4-b7b52042acba","name":"VerticleN"} 
+2026-03-05 15:33:39,531 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"f1eb6420-8d7b-4dea-94a4-b7b52042acba","name":"VerticleN"} 
+2026-03-05 15:33:39,531 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"f1eb6420-8d7b-4dea-94a4-b7b52042acba","name":"VerticleN"} 
+2026-03-05 15:33:39,531 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"f1eb6420-8d7b-4dea-94a4-b7b52042acba","name":"VerticleN"} 
+2026-03-05 15:34:11,830 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:34:11,835 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:34:11,836 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:34:11,839 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:34:11,843 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:34:11,866 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:34:11,871 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:34:11,874 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:34:11,916 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"2d551748-95ef-4041-914b-04eb8aaff510","name":"VerticleN"} 
+2026-03-05 15:34:11,916 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"2d551748-95ef-4041-914b-04eb8aaff510","name":"VerticleN"} 
+2026-03-05 15:34:11,916 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"2d551748-95ef-4041-914b-04eb8aaff510","name":"VerticleN"} 
+2026-03-05 15:34:11,916 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"2d551748-95ef-4041-914b-04eb8aaff510","name":"VerticleN"} 
+2026-03-05 15:35:00,641 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:35:00,648 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:35:00,650 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:35:00,652 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:35:00,657 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:35:00,676 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:35:00,685 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:35:00,697 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:35:00,739 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"e798f418-7777-4830-96fb-29ac369c906d","name":"VerticleN"} 
+2026-03-05 15:35:00,739 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"e798f418-7777-4830-96fb-29ac369c906d","name":"VerticleN"} 
+2026-03-05 15:35:00,739 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"e798f418-7777-4830-96fb-29ac369c906d","name":"VerticleN"} 
+2026-03-05 15:35:00,739 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"e798f418-7777-4830-96fb-29ac369c906d","name":"VerticleN"} 
+2026-03-05 15:36:23,804 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:36:23,811 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:36:23,814 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:36:23,818 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:36:23,821 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:36:23,840 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:36:23,847 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:36:23,852 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:36:23,894 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"346cc4db-dcc2-4f23-835c-bd00259c5369","name":"VerticleN"} 
+2026-03-05 15:36:23,894 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"346cc4db-dcc2-4f23-835c-bd00259c5369","name":"VerticleN"} 
+2026-03-05 15:36:23,894 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"346cc4db-dcc2-4f23-835c-bd00259c5369","name":"VerticleN"} 
+2026-03-05 15:36:23,894 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"346cc4db-dcc2-4f23-835c-bd00259c5369","name":"VerticleN"} 
+2026-03-05 15:37:08,511 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:37:08,516 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:37:08,519 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:37:08,522 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:37:08,528 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:37:08,559 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:37:08,570 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:37:08,586 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:37:08,619 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"86a89eed-7596-40b0-9c58-2766482da295","name":"VerticleN"} 
+2026-03-05 15:37:08,619 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"86a89eed-7596-40b0-9c58-2766482da295","name":"VerticleN"} 
+2026-03-05 15:37:08,619 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"86a89eed-7596-40b0-9c58-2766482da295","name":"VerticleN"} 
+2026-03-05 15:37:08,619 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"86a89eed-7596-40b0-9c58-2766482da295","name":"VerticleN"} 
+2026-03-05 15:39:07,712 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:39:07,719 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:39:07,720 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:39:07,723 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:39:07,726 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:39:07,752 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:39:07,760 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:39:07,768 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:39:07,823 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"cfca5ced-11ed-4e39-afcf-5091efbb5851","name":"VerticleN"} 
+2026-03-05 15:39:07,823 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"cfca5ced-11ed-4e39-afcf-5091efbb5851","name":"VerticleN"} 
+2026-03-05 15:39:07,823 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"cfca5ced-11ed-4e39-afcf-5091efbb5851","name":"VerticleN"} 
+2026-03-05 15:39:07,823 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"cfca5ced-11ed-4e39-afcf-5091efbb5851","name":"VerticleN"} 
+2026-03-05 15:40:45,290 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:40:45,298 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:40:45,299 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:40:45,301 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:40:45,303 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:40:45,320 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:40:45,326 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:40:45,332 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:40:45,368 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"b1931f15-6ddb-4335-8b9e-a57a99e29c73","name":"VerticleN"} 
+2026-03-05 15:40:45,368 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"b1931f15-6ddb-4335-8b9e-a57a99e29c73","name":"VerticleN"} 
+2026-03-05 15:40:45,368 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"b1931f15-6ddb-4335-8b9e-a57a99e29c73","name":"VerticleN"} 
+2026-03-05 15:40:45,368 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"b1931f15-6ddb-4335-8b9e-a57a99e29c73","name":"VerticleN"} 
+2026-03-05 15:40:59,723 [vert.x-eventloop-thread-0] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.MainVerticle on thread : vert.x-eventloop-thread-0
+2026-03-05 15:40:59,728 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleA on thread : vert.x-eventloop-thread-1
+2026-03-05 15:40:59,730 [vert.x-eventloop-thread-2] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleB on thread : vert.x-eventloop-thread-2
+2026-03-05 15:40:59,731 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAA on thread : vert.x-eventloop-thread-3
+2026-03-05 15:40:59,736 [vert.x-eventloop-thread-5] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleAB on thread : vert.x-eventloop-thread-5
+2026-03-05 15:40:59,753 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:40:59,762 [vert.x-eventloop-thread-3] DEBUG i.v.starter.verticles.MainVerticle - Stopped io.vertx.starter.verticles.VerticleAA
+2026-03-05 15:40:59,771 [vert.x-eventloop-thread-1] DEBUG i.v.starter.verticles.MainVerticle - Deployed io.vertx.starter.verticles.VerticleAB
+2026-03-05 15:40:59,809 [vert.x-eventloop-thread-7] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-7 with config: {"id":"706c0eeb-c27b-47e6-a762-f27a8a23dd0b","name":"VerticleN"} 
+2026-03-05 15:40:59,809 [vert.x-eventloop-thread-8] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-8 with config: {"id":"706c0eeb-c27b-47e6-a762-f27a8a23dd0b","name":"VerticleN"} 
+2026-03-05 15:40:59,809 [vert.x-eventloop-thread-9] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-9 with config: {"id":"706c0eeb-c27b-47e6-a762-f27a8a23dd0b","name":"VerticleN"} 
+2026-03-05 15:40:59,809 [vert.x-eventloop-thread-6] DEBUG i.v.starter.verticles.MainVerticle - Started io.vertx.starter.verticles.VerticleN on thread : vert.x-eventloop-thread-6 with config: {"id":"706c0eeb-c27b-47e6-a762-f27a8a23dd0b","name":"VerticleN"} 
